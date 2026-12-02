@@ -1,0 +1,11 @@
+{
+  "version": "2.2.1",
+  "notes": "Studio 2.2.1 : le Cloud définitif, six langues, et le partage d’un Tube.\r\n\r\nCloud : le Cloud d’essai des bêtas devient le Cloud définitif de LIGHTFORMCOLOR : vos comptes, vos organisations et vos Tubes sont gardés, rien à refaire.\r\nLangues : français, anglais, allemand, espagnol, néerlandais et italien (Réglages › Langue).\r\nPartage : depuis la fiche d’un Tube, partagez-le avec un autre compte, avec un rôle et une durée ; « Qui a accès » montre et retire les accès.\r\nVos fichiers restent dans Studio : chaque image ou vidéo ajoutée est copiée dans le dossier de Studio ; un fichier déplacé ou retiré de Google Drive, d’iCloud ou d’une clé ne disparaît plus. Les contenus déjà présents sont copiés une fois, en arrière-plan.\r\nPlus fluide : mode léger automatique pour les ordinateurs modestes (Réglages › Apparence › Performance) ; moins de vidéos d’aperçu en même temps.\r\n\r\nIn English: Studio 2.2.1 moves to the final LIGHTFORMCOLOR Cloud: the beta trial Cloud becomes the final Cloud, so your accounts, organizations and Tubes are kept. Six languages. Share a Tube with another account, with a role and a duration. Every image or video you add is copied into Studio’s folder, so a file moved or removed from Google Drive, iCloud or a USB key no longer disappears. Automatic light mode for modest computers.",
+  "pub_date": "2026-12-02T10:54:01.386Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdTBlUnB4RDZINlFSaUdvU2k1RVRPcFBRNS9wZnhkMllXUUJjejhMSG9NKzlMK1A2a3R3dmRlVDhZSEFZZmg4WmxDZHRHdG9zblRpUlQ1eTlFSU5qMkpoeTZtYUhGN3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA4ODE5CWZpbGU6TElHSFRGT1JNQ09MT1ItU3R1ZGlvLTIuMi4xLXg2NC1zZXR1cC5leGUKZXprWUVPRCtvK2tRMXdVUlR1MTRJNnVHVzlvdzBhcDk1elZnQ1p1OEx3MDY0Tm1yeFFiTlp1R3pKaHJDZFlvdzNBU25kMjBMc0p2V3VBY09Yc2xwQVE9PQo=",
+      "url": "https://github.com/WITH-BY/lfc-studio-releases/releases/download/v2.2.1/LIGHTFORMCOLOR-Studio-2.2.1-x64-setup.exe"
+    }
+  }
+}
